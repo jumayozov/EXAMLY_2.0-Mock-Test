@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#126b55">
+  <title>EXAMLY 2.0 — Smart Exam Preparation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="authView" class="auth-layout">
+    <section class="auth-hero">
+      <a class="brand brand-light" href="#"><span class="brand-mark">e</span><span>EXAMLY</span></a>
+      <div class="hero-copy">
+        <span class="eyebrow">PREPARE WITH PURPOSE</span>
+        <h1>Your next score<br><em>starts here.</em></h1>
+        <p>SAT, IELTS va Multilevel uchun bitta aqlli tayyorgarlik makoni.</p>
+        <div class="hero-pills"><span>✦ AI Tutor</span><span>◷ Full Mock</span><span>↗ Progress</span></div>
+      </div>
+      <span class="hero-foot">LEARN SMARTER. GO FURTHER.</span>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-card">
+        <a class="brand brand-dark" href="#"><span class="brand-mark">e</span><span>EXAMLY</span></a>
+        <div class="auth-heading"><span class="eyebrow">WELCOME TO EXAMLY</span><h2 id="authTitle">Hisob yaratish</h2><p id="authSubtitle">EXAMLY bilan tayyorgarlikni boshlang.</p></div>
+        <form id="authForm" novalidate>
+          <div class="field" id="nameField"><label for="fullName">Ismingiz</label><input id="fullName" type="text" placeholder="Ism va familiyangiz" autocomplete="name"></div>
+          <div class="field"><label for="email">Email manzil</label><input id="email" type="email" placeholder="example@gmail.com" autocomplete="email" required></div>
+          <div class="field"><label for="password">Parol</label><input id="password" type="password" placeholder="Kamida 6 ta belgi" autocomplete="current-password" required minlength="6"></div>
+          <button class="btn btn-primary auth-submit" id="authSubmit" type="submit">Ro‘yxatdan o‘tish <span>→</span></button>
+          <p class="auth-switch" id="authSwitch">Hisobingiz bormi? <button type="button" id="switchAuth">Kirish</button></p>
+        </form>
+        <div class="auth-note"><span class="note-dot"></span><span>Hozircha demo rejim: ma’lumotlar faqat shu brauzerda saqlanadi. Haqiqiy akkauntlar uchun Supabase ulanishi keyin qo‘shiladi.</span></div>
+        <p class="auth-error" id="authError" role="alert"></p>
+      </div>
+    </section>
+  </div>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand brand-dark sidebar-brand" href="#"><span class="brand-mark">e</span><span>EXAMLY</span></a>
+      <div class="side-label">MENU</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Bosh sahifa</button>
+        <button class="nav-item" data-page="tests"><span>▤</span> Mock testlar</button>
+        <button class="nav-item" data-page="practice"><span>✎</span> Mashq qilish</button>
+        <button class="nav-item" data-page="tutor"><span>✦</span> AI Tutor <i>NEW</i></button>
+        <button class="nav-item" data-page="writing"><span>▧</span> Writing tekshirish</button>
+        <button class="nav-item" data-page="progress"><span>↗</span> Natijalarim</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="upgrade-card"><span class="upgrade-icon">✦</span><b>Har kuni yaxshiroq</b><p>Reja asosida mashq qiling va natijangizni kuzating.</p></div><button class="nav-item logout" id="logoutBtn"><span>↪</span> Chiqish</button></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div><span class="top-kicker">SMART EXAM PREPARATION</span><h2 id="pageTitle">Bosh sahifa</h2></div><div class="top-user"><div class="user-avatar" id="userAvatar">U</div><div><b id="userName">Foydalanuvchi</b><small>Demo account</small></div></div></header>
+      <div class="page-content">
+        <section class="page active" id="page-home">
+          <div class="welcome-banner"><div><span class="eyebrow">YOUR JOURNEY STARTS NOW</span><h1>Salom, <span id="welcomeName">do‘stim</span>! 👋</h1><p>Bugun kichik qadam tashlang — katta natija sari yaqinlashing.</p><button class="btn btn-white" data-goto="tests">Testni boshlash <span>→</span></button></div><div class="banner-art"><div class="art-ring"></div><div class="art-score"><small>TARGET SCORE</small><strong>7.5</strong><span>IELTS GOAL</span></div></div></div>
+          <div class="section-heading"><div><span class="eyebrow">YOUR WORKSPACE</span><h2>Tayyorgarlik markazi</h2></div><span class="muted">Barcha kerakli vositalar bir joyda</span></div>
+          <div class="feature-grid">
+            <article class="feature-card feature-ielts" data-goto="tests"><div class="feature-icon">🌍</div><span class="feature-tag">LANGUAGE</span><h3>IELTS</h3><p>Listening, Reading, Writing va Speaking bo‘yicha mashqlar.</p><button class="text-link">Mashq qilish →</button></article>
+            <article class="feature-card feature-sat" data-goto="tests"><div class="feature-icon">📘</div><span class="feature-tag">ACADEMIC</span><h3>SAT</h3><p>Reading & Writing va Math bo‘limlariga tayyorlaning.</p><button class="text-link">Mashq qilish →</button></article>
+            <article class="feature-card feature-multi" data-goto="tests"><div class="feature-icon">🎯</div><span class="feature-tag">UZBEKISTAN</span><h3>Multilevel</h3><p>Milliy chet tili imtihoni uchun tayyorgarlik.</p><button class="text-link">Mashq qilish →</button></article>
+          </div>
+          <div class="lower-grid"><article class="panel daily-panel"><div class="panel-title"><div><span class="eyebrow">DAILY PLAN</span><h3>Bugungi reja</h3></div><span class="soft-badge">Demo plan</span></div><div class="task-list"><label><input type="checkbox"> <span><b>10 ta Reading savoli</b><small>15 daqiqa · IELTS</small></span></label><label><input type="checkbox"> <span><b>Writing Task 2 mashqi</b><small>25 daqiqa · IELTS</small></span></label><label><input type="checkbox"> <span><b>AI Tutor bilan takrorlash</b><small>10 daqiqa · General</small></span></label></div></article><article class="panel progress-mini"><span class="eyebrow">YOUR ACTIVITY</span><h3>O‘quv faolligi</h3><div class="mini-stat"><strong id="testsDone">0</strong><span>Yakunlangan testlar</span></div><div class="progress-track"><span id="progressBar" style="width:0%"></span></div><small class="muted">Mashqlarni bajarganingiz sari bu ko‘rsatkich oshadi.</small></article></div>
+        </section>
+
+        <section class="page" id="page-tests"><div class="section-heading"><div><span class="eyebrow">PRACTICE UNDER PRESSURE</span><h2>Mock testlar</h2><p class="muted">Imtihon formatidagi namunaviy testlardan birini tanlang.</p></div></div><div class="test-grid" id="testGrid"></div><div class="panel test-area hidden" id="testArea"><div class="test-top"><div><span class="eyebrow" id="testType">IELTS PRACTICE</span><h3 id="testTitle">Reading mini test</h3></div><span class="timer" id="testTimer">10:00</span></div><div class="question-progress"><span id="questionCounter">1 / 5</span><div class="progress-track"><span id="questionBar" style="width:20%"></span></div></div><div id="questionContent"></div><div class="test-actions"><button class="btn btn-outline" id="prevQuestion">← Oldingi</button><button class="btn btn-primary" id="nextQuestion">Keyingi →</button></div><div class="test-result hidden" id="testResult"></div></div></section>
+
+        <section class="page" id="page-practice"><div class="section-heading"><div><span class="eyebrow">BUILD YOUR SKILLS</span><h2>Bo‘limlar bo‘yicha mashq</h2><p class="muted">O‘zingizga kerakli ko‘nikmani tanlang.</p></div></div><div class="practice-grid"><button class="practice-card" data-practice="Listening"><span>🎧</span><b>Listening</b><small>Eshitib tushunish</small></button><button class="practice-card" data-practice="Reading"><span>📖</span><b>Reading</b><small>Matnni tushunish</small></button><button class="practice-card" data-practice="Writing"><span>✍️</span><b>Writing</b><small>Yozma nutq</small></button><button class="practice-card" data-practice="Speaking"><span>🎙️</span><b>Speaking</b><small>Og‘zaki nutq</small></button><button class="practice-card" data-practice="SAT Math"><span>➗</span><b>SAT Math</b><small>Matematika</small></button><button class="practice-card" data-practice="Vocabulary"><span>🔤</span><b>Vocabulary</b><small>Yangi so‘zlar</small></button></div><div class="panel practice-detail hidden" id="practiceDetail"><div class="panel-title"><h3 id="practiceTitle">Reading</h3><button class="icon-btn" id="closePractice">✕</button></div><p id="practicePrompt"></p><div id="practiceOptions"></div><div id="practiceFeedback" class="feedback hidden"></div></div></section>
+
+        <section class="page" id="page-tutor"><div class="section-heading"><div><span class="eyebrow">YOUR STUDY COMPANION</span><h2>AI Tutor</h2><p class="muted">Savolingizni yozing — demo tutor mavzuni tushuntirishga yordam beradi.</p></div><span class="soft-badge">Demo assistant</span></div><div class="chat-panel"><div class="chat-head"><div class="tutor-avatar">✦</div><div><b>EXAMLY Tutor</b><small><span class="online-dot"></span> O‘quv yordamchisi</small></div></div><div class="chat-messages" id="chatMessages"><div class="chat-bubble bot">Salom! Men EXAMLY Tutor’man. IELTS, SAT yoki ingliz tili bo‘yicha savolingizni yozing. Hozir demo rejimda ishlayapman. 😊</div></div><form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Savolingizni shu yerga yozing..." autocomplete="off"><button class="btn btn-primary" type="submit">Yuborish ↑</button></form></div></section>
+
+        <section class="page" id="page-writing"><div class="section-heading"><div><span class="eyebrow">WRITE. REVIEW. IMPROVE.</span><h2>Writing tekshirish</h2><p class="muted">Matningizni kiriting va demo tahlilni oling.</p></div></div><div class="panel writing-panel"><div class="writing-toolbar"><label for="writingType">Topshiriq turi</label><select id="writingType"><option>IELTS Writing Task 2</option><option>IELTS Writing Task 1</option><option>General English Essay</option><option>SAT Essay Practice</option></select></div><textarea id="writingText" rows="10" placeholder="Essay matningizni shu yerga yozing..."></textarea><div class="writing-bottom"><span id="wordCount">0 words</span><button class="btn btn-primary" id="checkWriting">Matnni tahlil qilish →</button></div><div class="writing-feedback hidden" id="writingFeedback"></div></div></section>
+
+        <section class="page" id="page-progress"><div class="section-heading"><div><span class="eyebrow">YOUR IMPROVEMENT</span><h2>Natijalarim</h2><p class="muted">Bajargan mashqlaringiz statistikasi.</p></div></div><div class="stats-grid"><article class="stat-card"><span>Yakunlangan testlar</span><strong id="statTests">0</strong><small>Jami</small></article><article class="stat-card"><span>To‘g‘ri javoblar</span><strong id="statCorrect">0</strong><small>Demo natijalar</small></article><article class="stat-card"><span>Yozilgan so‘zlar</span><strong id="statWords">0</strong><small>Writing mashqlari</small></article></div><div class="panel"><h3>Oxirgi faoliyat</h3><div id="activityList" class="activity-list"><p class="muted">Hozircha faoliyat yo‘q. Birinchi testingizni boshlang!</p></div></div></section>
+      </div>
+      <footer class="app-footer">© 2026 EXAMLY · Learn smarter. Go further.</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
